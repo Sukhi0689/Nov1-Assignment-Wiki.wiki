@@ -24,12 +24,12 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 1. Clone the repository:
 bash
 Copy code
-git clone https://github.com/username/Wiki for Assignment 3.git
+git clone https://github.com/Sukhi0689/Wiki-for-Assignment 3.git
 
 2. Navigate to the project directory:
 bash
 Copy code
-cd Wiki for Assignment 3
+cd Wiki-for-Assignment-3
 
 3. Install the required dependencies:
 bash
