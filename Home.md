@@ -5,6 +5,7 @@
 This is the wiki portion of my 3rd assignment for the VCC course in October 2024. It is a simple demonstration of Wiki.
 
 # Table of Contents
+
 1. Overview
 2. Features
 3. Installation
@@ -14,31 +15,39 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 7. License
 # Features
 #####  User Profiles: Create and customize your profile showcasing your skills and interests.
-## Skill Listings: Post skills you can teach and browse skills offered by others.
-## Messaging System: Communicate directly with users to arrange lessons and share resources.
-## Rating System: Rate and review skill exchanges to help build community trust.
-Installation
-Clone the repository:
+##### Skill Listings: Post skills you can teach and browse skills offered by others.
+#####  Messaging System: Communicate directly with users to arrange lessons and share resources.
+#####  Rating System: Rate and review skill exchanges to help build community trust.
+
+# Installation
+
+1. Clone the repository:
 bash
 Copy code
 git clone https://github.com/username/SkillSwap.git
-Navigate to the project directory:
+
+2. Navigate to the project directory:
 bash
 Copy code
 cd SkillSwap
-Install the required dependencies:
+
+3. Install the required dependencies:
 bash
 Copy code
 npm install
-Start the development server:
+
+4. Start the development server:
 bash
 Copy code
 npm start
-Open your browser and go to http://localhost:3000.
-Usage
-Create an account and set up your profile.
-Browse available skills and connect with other users.
-Share your expertise and learn something new!
+
+5. Open your browser and go to http://localhost:3000.
+
+# Usage
+
+### Create an account and set up your profile.
+### Browse available skills and connect with other users.
+### Share your expertise and learn something new!
 Contributing
 Contributions are welcome! To contribute:
 
