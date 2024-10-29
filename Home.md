@@ -45,20 +45,25 @@ npm start
 
 # Usage
 
-### Create an account and set up your profile.
-### Browse available skills and connect with other users.
-### Share your expertise and learn something new!
-Contributing
-Contributions are welcome! To contribute:
+#####  Create an account and set up your profile.
+#####  Browse available skills and connect with other users.
+#####  Share your expertise and learn something new!
 
-Fork the repository.
-Create a new branch (git checkout -b feature/YourFeature).
-Make your changes and commit them (git commit -m 'Add YourFeature').
-Push to the branch (git push origin feature/YourFeature).
-Open a pull request.
-Credits
-John Doe: Project lead and developer.
-Jane Smith: UI/UX designer.
-Alex Lee: Community manager.
+# Contributing
+
+## Contributions are welcome! To contribute:
+
+1. Fork the repository.
+2. Create a new branch (git checkout -b feature/YourFeature).
+3. Make your changes and commit them (git commit -m 'Add YourFeature').
+4. Push to the branch (git push origin feature/YourFeature).
+5. Open a pull request.
+
+# Credits
+
+- John Doe: Project lead and developer.
+- Jane Smith: UI/UX designer.
+- Alex Lee: Community manager.
+
 License
 This project is licensed under the MIT License.
