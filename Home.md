@@ -9,14 +9,14 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 2. Features
 3. Installation
 4. Usage
-Contributing
-Credits
-License
-Features
-User Profiles: Create and customize your profile showcasing your skills and interests.
-Skill Listings: Post skills you can teach and browse skills offered by others.
-Messaging System: Communicate directly with users to arrange lessons and share resources.
-Rating System: Rate and review skill exchanges to help build community trust.
+5. Contributing
+6. Credits
+7. License
+# Features
+## User Profiles: Create and customize your profile showcasing your skills and interests.
+## Skill Listings: Post skills you can teach and browse skills offered by others.
+## Messaging System: Communicate directly with users to arrange lessons and share resources.
+## Rating System: Rate and review skill exchanges to help build community trust.
 Installation
 Clone the repository:
 bash
