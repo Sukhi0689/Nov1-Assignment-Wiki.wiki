@@ -64,5 +64,6 @@ npm start
 - Sukhwinder Kaur: Project lead and developer.
 - Sukhwinder Kaur: UI/UX designer.
 
-License
+# License
+
 This project is licensed under the Apache-2.0 License.
