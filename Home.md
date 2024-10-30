@@ -2,7 +2,7 @@
 
 # Description
 
-This is the wiki portion of my 3rd assignment for the VCC course in October 2024. It is a simple demonstration of Wiki.
+An enthusiatic learner who is pursuing her studies in Web Developer program at triOS College:smile:.This is the wiki portion of my 3rd assignment for the VCC course in October 2024. It is a simple demonstration of Wiki.
 
 # Table of Contents
 
