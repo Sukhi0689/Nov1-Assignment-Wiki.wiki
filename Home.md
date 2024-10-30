@@ -4,7 +4,7 @@
 
 This is the wiki portion of my 3rd assignment for the VCC course in October 2024. It is a simple demonstration of Wiki.
 
-# ![Table of Contents](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fillustrations%2Ftable-of-contents-icon&psig=AOvVaw0xINKv7UMA8Nyzn6tEqAAN&ust=1730388003916000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJCw1eSztokDFQAAAAAdAAAAABAE)
+# Table of Contents
 
   - [Features](#Features)
   - [Installation](#Installation)
