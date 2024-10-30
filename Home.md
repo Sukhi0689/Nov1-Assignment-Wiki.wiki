@@ -66,4 +66,4 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 
 # License
 
-This project is licensed under the [Apache-2.0]
+This project is licensed under the [Apache-2.0]http://www.apache.org/licenses
