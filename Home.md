@@ -4,7 +4,7 @@
 
 This is the wiki portion of my 3rd assignment for the VCC course in October 2024. It is a simple demonstration of Wiki.
 
-# [(https://www.google.com/search?sca_esv=7acc2a8aceb80322&rlz=1C5CHFA_enCA1126CA1126&q=table+of+contents+logo&udm=2&fbs=AEQNm0A633aOWMcGwo5EkodWqZWQxPIwflRJ4Hu3ORx2YNN2hMyLXvg7YutBzzEkH5jrqRZVNqsK5Bw5ddbAfF-taybgSSQV7ogjWSUk63vkbvL-w7wplyYljl--izGla_RJHQhdiGyVfedERY6-5VfW4M7BV3Ud5xzVSoH7Zzd0edbV8j9TFjV_MhEJQhb7WmcnaxJEZCsQrhOzFoPtN07fPg85l8T3FA&sa=X&ved=2ahUKEwjtv-6bsraJAxWCETQIHZ2gM24QtKgLegQIFBAB&biw=1200&bih=716&dpr=2#vhid=WRhcmn9vBZF-fM&vssid=mosaic)] Table of Contents
+# ![Alt text](https://www.google.com/search?sca_esv=7acc2a8aceb80322&rlz=1C5CHFA_enCA1126CA1126&q=table+of+contents+logo&udm=2&fbs=AEQNm0A633aOWMcGwo5EkodWqZWQxPIwflRJ4Hu3ORx2YNN2hMyLXvg7YutBzzEkH5jrqRZVNqsK5Bw5ddbAfF-taybgSSQV7ogjWSUk63vkbvL-w7wplyYljl--izGla_RJHQhdiGyVfedERY6-5VfW4M7BV3Ud5xzVSoH7Zzd0edbV8j9TFjV_MhEJQhb7WmcnaxJEZCsQrhOzFoPtN07fPg85l8T3FA&sa=X&ved=2ahUKEwjtv-6bsraJAxWCETQIHZ2gM24QtKgLegQIFBAB&biw=1200&bih=716&dpr=2#vhid=WRhcmn9vBZF-fM&vssid=mosaic)Table of Contents
 
   - [Features](#Features)
   - [Installation](#Installation)
