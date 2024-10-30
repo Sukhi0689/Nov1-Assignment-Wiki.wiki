@@ -13,6 +13,7 @@ An enthusiatic learner who is pursuing her studies in Web Developer program at t
 🌟 [Credits](#credits)  
 📄 [License](#license)  
 
+
 ✨ [Features](#features)
 
 #####  User Profiles: Create and customize your profile showcasing your skills and interests.
@@ -43,6 +44,7 @@ An enthusiatic learner who is pursuing her studies in Web Developer program at t
    ```bash
    npm start
    ```
+
 📖 [Usage](#usage) 
 
 #####  Create an account and set up your profile.
