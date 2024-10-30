@@ -13,15 +13,14 @@ An enthusiatic learner who is pursuing her studies in Web Developer program at t
 🌟 [Credits](#credits)  
 📄 [License](#license)  
 
-
-# Features
+✨ [Features](#features)
 
 #####  User Profiles: Create and customize your profile showcasing your skills and interests.
 ##### Skill Listings: Post skills you can teach and browse skills offered by others.
 #####  Messaging System: Communicate directly with users to arrange lessons and share resources.
 #####  Rating System: Rate and review skill exchanges to help build community trust.
 
-# Installation
+🛠️ [Installation](#installation)
 
 ## To install this project, follow these steps:
 
@@ -44,13 +43,13 @@ An enthusiatic learner who is pursuing her studies in Web Developer program at t
    ```bash
    npm start
    ```
-# Usage
+📖 [Usage](#usage) 
 
 #####  Create an account and set up your profile.
 #####  Browse available skills and connect with other users.
 #####  Share your expertise and learn something new!
 
-# Contributing
+🤝 [Contributing](#contributing) 
 
 ## Contributions are welcome! To contribute:
 
@@ -60,11 +59,11 @@ An enthusiatic learner who is pursuing her studies in Web Developer program at t
 4. Push to the branch (git push origin feature/YourFeature).
 5. Open a pull request.
 
-# Credits
+🌟 [Credits](#credits)
 
 - Sukhwinder Kaur: Project lead and developer.
 - Sukhwinder Kaur: UI/UX designer.
 
-# License
+📄 [License](#license)  
 
 This project is licensed under the [Apache License](http://www.apache.org/licenses)
