@@ -6,12 +6,11 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 
 # Table of Contents
 
-1. Features
-2. Installation
-3. Usage
-4. Contributing
-5. Credits
-6. License
+  - [Features](#Features)
+  - [Usage](#usage)
+  - [Contributing](#contributing)
+  - [Credits](#credits)
+  - [License](#license)
 
 # Features
 
