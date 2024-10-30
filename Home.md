@@ -6,12 +6,13 @@ An enthusiatic learner who is pursuing her studies in Web Developer program at t
 
 # 🔢 Table of Contents
 
-  - [Features](#Features)
-  - [Installation](#Installation)
-  - [Usage](#usage)
-  - [Contributing](#contributing)
-  - [Credits](#credits)
-  - [License](#license)
+✨ [Features](#features)  
+🛠️ [Installation](#installation)  
+📖 [Usage](#usage)  
+🤝 [Contributing](#contributing)  
+🌟 [Credits](#credits)  
+📄 [License](#license)  
+
 
 # Features
 
