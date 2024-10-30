@@ -6,14 +6,15 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 
 # Table of Contents
 
-1. Overview
-2. Features
-3. Installation
-4. Usage
-5. Contributing
-6. Credits
-7. License
+1. Features
+2. Installation
+3. Usage
+4. Contributing
+5. Credits
+6. License
+
 # Features
+
 #####  User Profiles: Create and customize your profile showcasing your skills and interests.
 ##### Skill Listings: Post skills you can teach and browse skills offered by others.
 #####  Messaging System: Communicate directly with users to arrange lessons and share resources.
