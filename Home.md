@@ -24,13 +24,13 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 
 ## To install this project, follow these steps:
 
-1. Clone the repository: bash git clone https://github.com/yourusername/your-repo.git
+Clone the repository: bash git clone https://github.com/yourusername/your-repo.git
 
-2. Navigate to the project directory: bash cd your-repo
+Navigate to the project directory: bash cd your-repo
 
-3. Install the dependencies: bash npm install
+Install the dependencies: bash npm install
 
-4. Start the application: bash npm start
+Start the application: bash npm start
 
 # Usage
 
