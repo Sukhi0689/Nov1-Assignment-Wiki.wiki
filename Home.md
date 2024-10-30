@@ -2,9 +2,9 @@
 
 # Description
 
-An enthusiatic learner who is pursuing her studies in Web Developer program at triOS College :smile: .This is the wiki portion of my 3rd assignment for the VCC course in October 2024. It is a simple demonstration of Wiki.
+An enthusiatic learner who is pursuing her studies in Web Developer program at triOS College :smile: .This is the wiki portion of my 3rd assignment for the VCC course in October 2024. It is a simple demonstration of Wiki. Here, you will find detailed features, installation process, usage information and best practices for getting the most out of the project 👍 
 
-# Table of Contents
+# 🔢 Table of Contents
 
   - [Features](#Features)
   - [Installation](#Installation)
